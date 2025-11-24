@@ -45,7 +45,7 @@ public List<String> getTitanicPassengers(int count) {
 }
 ```
 
-See: [`Applicaiton2.java`](src/main/java/com/example/trfd/Applicaiton2.java)
+See: [`Application2.java`](src/main/java/com/example/trfd/Application2.java)
 
 ### Approach 2: Global (Flexible)
 
@@ -63,7 +63,7 @@ CommandLineRunner runner(ChatClient.Builder builder,
 }
 ```
 
-See: [`Applicaiton.java`](src/main/java/com/example/trfd/Applicaiton.java)
+See: [`Application.java`](src/main/java/com/example/trfd/Application.java)
 
 ## Key Components
 

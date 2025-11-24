@@ -17,10 +17,10 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.lang.Nullable;
 
 // @SpringBootApplication
-public class Applicaiton2 {
+public class Application2 {
 
 	public static void main(String[] args) {
-		SpringApplication.run(Applicaiton2.class, args);
+		SpringApplication.run(Application2.class, args);
 	}
 
 	@Bean
