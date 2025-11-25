@@ -2,6 +2,8 @@
 
 A demo project showing how to convert Spring AI tool responses from JSON to alternative formats like TOON, XML, CSV, and YAML.
 
+Related the [Beyond JSON: Converting Spring AI Tool Response Formats to TOON, XML, CSV, YAML, ...](https://spring.io/blog/2025/11/25/spring-ai-tool-response-formats) blog post.
+
 ## What This Does
 
 Demonstrates two approaches to convert tool calling response formats in Spring AI:
