@@ -95,7 +95,7 @@ public DelegatorToolCallbackProvider provider(
 
 ## Learn More
 
-See [`BLOG_POST.md`](BLOG_POST.md) for:
+See related blog: [Beyond JSON: Converting Spring AI Tool Response Formats to TOON, XML, CSV, YAML, ...](https://spring.io/blog/2025/11/25/spring-ai-tool-response-formats) for:
 - Detailed implementation guide
 - Format comparison and benchmarks
 - Best practices and recommendations
